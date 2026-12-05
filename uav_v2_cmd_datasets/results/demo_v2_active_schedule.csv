@@ -1,0 +1,5 @@
+﻿uav_id,submit_time,start_time,end_time,location,altitude_m,mission
+UAV-07,03/12/2026 08:20,03/12/2026 16:15,05/12/2026 21:15,Khu-A,90,Quan trắc môi trường
+UAV-08,04/12/2026 10:00,04/12/2026 10:30,05/12/2026 12:00,Khu-A,60,Vận chuyển máu
+UAV-09,04/12/2026 10:05,04/12/2026 11:00,06/12/2026 09:00,Khu-A,120,Khảo sát bản đồ
+UAV-10,04/12/2026 10:10,05/12/2026 08:00,06/12/2026 17:00,Khu-B,60,Giám sát nông nghiệp

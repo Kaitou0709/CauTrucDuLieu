@@ -1,0 +1,16 @@
+﻿scenario_code,csv_file,n_requests,runtime_ms,auto_purged,active_remaining,approved_direct,changed_alt,delayed
+scenario_A_ngan_han,scenario_A_ngan_han_run1.csv,500,12.582,496,4,453,46,1
+scenario_A_ngan_han,scenario_A_ngan_han_run2.csv,500,11.935,495,5,466,33,1
+scenario_A_ngan_han,scenario_A_ngan_han_run3.csv,500,12.814,498,2,462,36,2
+scenario_A_ngan_han,scenario_A_ngan_han_run4.csv,500,12.977,498,2,446,54,0
+scenario_A_ngan_han,scenario_A_ngan_han_run5.csv,500,12.665,496,4,459,38,3
+scenario_B_trung_han,scenario_B_trung_han_run1.csv,500,22.428,494,6,343,126,31
+scenario_B_trung_han,scenario_B_trung_han_run2.csv,500,18.892,492,8,378,89,33
+scenario_B_trung_han,scenario_B_trung_han_run3.csv,500,21.181,496,4,362,107,31
+scenario_B_trung_han,scenario_B_trung_han_run4.csv,500,21.111,492,8,337,128,35
+scenario_B_trung_han,scenario_B_trung_han_run5.csv,500,21.588,494,6,352,109,39
+scenario_C_dai_han,scenario_C_dai_han_run1.csv,500,85.127,434,66,28,23,449
+scenario_C_dai_han,scenario_C_dai_han_run2.csv,500,80.202,419,81,36,44,420
+scenario_C_dai_han,scenario_C_dai_han_run3.csv,500,88.252,430,70,19,22,459
+scenario_C_dai_han,scenario_C_dai_han_run4.csv,500,81.312,440,60,20,25,455
+scenario_C_dai_han,scenario_C_dai_han_run5.csv,500,82.032,427,73,35,34,431
